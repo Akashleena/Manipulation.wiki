@@ -1,6 +1,0 @@
-Objective: To learn how to import a Solidworks Industrial Arm CAD model and implement motion planning using MoveIt.
-
-!https://miro.medium.com/max/3200/1*G2p3F61YGUAmZTyXFzNAeQ.png(General Workflow)!
-
-
-
